@@ -18,6 +18,8 @@ Metinler yapay zekâ desteğiyle (Claude, Anthropic) yazılmış ve gözden geç
 
 Değişiklikler: yapılar baş-boyun bölgesine göre seçilmiş, sinir ve damarlar merkez çizgileri üzerinde şematik tüplerle yeniden oluşturulmuş, yüzeyler sıkıştırılmış ve 1 mm'lik etiket hacmine dönüştürülerek kesit plakaları üretilmiştir. Türetilen dosyalar (`models/atlas_*.glb`, `model/lab_*.png`) CC BY-SA 4.0 lisanslıdır.
 
+**Anestezi ve Fossalar modülleri (ön sürüm).** `models/moduller.glb` aynı modelden türetilmiştir: fossa hacimleri kemik modelleri arasındaki aralıktan hesaplanmış, ganglion pterygopalatinum ile dalları kemik kanallarına ve açıklıklarına göre elle çizilmiş, uyuşan alan yüzeyleri diş eti modelinden seçilmiştir. Dosya CC BY-SA 4.0 lisanslıdır. Modül metinleri şu iki kitapla karşılaştırılarak yazılmıştır; kitaplardan metin alınmamıştır: Standring S, ed. *Gray's Anatomy*. 43. baskı. Elsevier; 2026. Malamed SF. *Handbook of Local Anesthesia*. 8. baskı. Elsevier; 2027.
+
 ## 3. MR kesitleri
 
 - **IXI veri seti** — [brain-development.org/ixi-dataset](https://brain-development.org/ixi-dataset/), katılımcı IXI075 (Guy's Hastanesi, Londra; 1,5 T), T1 ve T2 ağırlıklı seriler. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
